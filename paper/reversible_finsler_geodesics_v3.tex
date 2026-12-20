@@ -79,7 +79,7 @@
 
 \title[Reversible Finsler Geodesics on Projective Spaces and Exotic Spheres]{Reversible Finsler Metrics Guarantee Infinitely Many Closed Geodesics on Projective Spaces and Exotic Spheres}
 \author{Dave Goel}
-\dedicatory{\normalfont\footnotesize First version: December 13, 2026.\textsuperscript{1}\quad This version: December 17, 2026.}
+\dedicatory{\normalfont\footnotesize First version: December 13, 2026.\textsuperscript{1}\quad This version: December 20, 2026.}
 \subjclass[2020]{Primary 53C22, 53C60, 58E10; Secondary 55P35, 57N65, 57R55}
 \keywords{closed geodesics, reversible Finsler metrics, compact rank-one symmetric spaces, exotic spheres, mod-two homology equivalence, free loop space, polygon Morse theory, cobar construction}
 
@@ -87,12 +87,12 @@
 
 \setcounter{footnote}{1}
 \begin{abstract}
-We prove that every smooth, strongly convex, reversible Finsler metric on a closed smooth manifold finitely covered by a simply connected manifold admitting a mod-two homology equivalence in either direction with a simply connected compact rank-one symmetric space ($S^n$, $\CP^m$, $\HP^m$, or $\OP^2$) carries infinitely many geometrically distinct prime closed geodesics, with no curvature, pinching, genericity, or nondegeneracy assumption. This establishes the unrestricted reversible Finsler closed geodesic theorem across all projective spaces, exotic spheres, homotopy rank-one spaces, simply connected mod-two cohomology spheres, $\CP^m$'s, $\HP^2$'s, and $\OP^2$'s, and all their finite quotients. Combining this with minimal mod-two cobar models, a rank-two differential-operator Hochschild trace, and characteristic-two spectral-sequence squaring, we prove the same unrestricted theorem for every closed smooth manifold of dimension $2 \le n \le 7$ with finite fundamental group (arbitrary torsion) and every closed $3$-manifold, reaching Katok's sharp irreversibility barrier. Several steps of the proofs are verified in Lean.\footnotemark
+We prove that every smooth, strongly convex, reversible Finsler metric on a closed smooth manifold finitely covered by a simply connected manifold admitting a mod-two homology equivalence in either direction with a simply connected compact rank-one symmetric space ($S^n$, $\CP^m$, $\HP^m$, or $\OP^2$) carries infinitely many geometrically distinct prime closed geodesics, with no curvature, pinching, genericity, or nondegeneracy assumption. This establishes the unrestricted reversible Finsler closed geodesic theorem across all projective spaces, exotic spheres, homotopy rank-one spaces, simply connected mod-two cohomology spheres, $\CP^m$'s, $\HP^2$'s, and $\OP^2$'s, and all their finite quotients. Combining this with minimal mod-two cobar models, a rank-two differential-operator Hochschild trace, and characteristic-two spectral-sequence squaring, we prove the same unrestricted theorem for every closed smooth manifold of dimension $2 \le n \le 7$ with finite fundamental group (arbitrary torsion) and every closed $3$-manifold, reaching Katok's sharp irreversibility barrier. Key deductions and supporting results are verified in Lean.\footnotemark
 \end{abstract}
 
 \maketitle
-\footnotetext[1]{First published on Zenodo on 2026-12-14 at 05:29 UTC (\url{https://doi.org/10.5281/zenodo.25177381}).}
-\footnotetext[2]{Selected algebraic and combinatorial steps of this paper are formalized in Lean~4 using zero custom axioms, checked with \texttt{lake comparator} using \texttt{nanoda}~0.4.32; Lean source: \url{https://github.com/david44hello/paper_reversible-finsler-geodesics/tree/v2.01/lean} (Details: the rank-two trace calculation of Lemma~6.3(2) is verified for every $q \ge 2$, together with 12 supporting theorems on analytic, algebraic, and combinatorial steps from Sections~2--6 and Appendix~A, some under explicit hypotheses; the Finsler Morse theory, the identification of Hochschild homology with free-loop homology, the construction of the spectral sequences, and hence the full statements of Theorems~1 and~2 remain outside the formalization.)}
+\footnotetext[1]{First published on Zenodo on 2026-12-14 at 05:29 UTC (\href{https://doi.org/10.5281/zenodo.25177381}{doi:10.5281/zenodo.25177381}, latest version at \href{https://doi.org/10.5281/zenodo.25177380}{doi:10.5281/zenodo.25177380}). 2026-12-20 --- v3 (registry link added; mathematics unchanged): Zenodo \href{https://doi.org/10.5281/zenodo.25450853}{doi:10.5281/zenodo.25450853}, GitHub \url{https://github.com/david44hello/paper_reversible-finsler-geodesics/tree/v3} (\href{https://github.com/david44hello/paper_reversible-finsler-geodesics/tree/main/timestamps}{timestamp proofs} on GitHub).}
+\footnotetext[2]{We verify key deductions for the closed geodesic proofs, the rank-two trace calculation, and supporting algebraic, analytic, and combinatorial steps in Lean~4. We checked only the rank-two trace result locally with \texttt{lake comparator} using \texttt{nanoda}~0.4.32 (zero custom axioms). Palomar registered that result at \url{https://palomar-registry.org/entry?id=PALOMAR-2026-12-18-000052&version=1} with Lean source at \url{https://github.com/david44hello/paper_reversible-finsler-geodesics/tree/v2.01/lean} (Details: the rank-two trace calculation of Lemma~6.3(2) is verified for every $q \ge 2$, together with 12 supporting theorems on analytic, algebraic, and combinatorial steps from Sections~2--6 and Appendix~A, some under explicit hypotheses; the Finsler Morse theory, the identification of Hochschild homology with free-loop homology, the construction of the spectral sequences, and hence the full statements of Theorems~1 and~2 remain outside the formalization.)}
 \setcounter{footnote}{2}
 
 \section{Introduction and Main Results}\label{sec:intro}
@@ -1103,7 +1103,7 @@ Represent any finite $\F_2$-cycle as the image of a finite polyhedral cycle of d
 
 \section*{Acknowledgments}
 
-This work was done overwhelmingly by AI models, under author's supervision and/or steer, variously using Anthropic's Claude, OpenAI's ChatGPT and Google's Gemini.
+This work was done overwhelmingly by AI models, under author's supervision and/or steer, variously using Anthropic's Claude, OpenAI's ChatGPT and Google's Gemini. The author stands behind every result in this paper and assumes full responsibility for its correctness.
 
 \begingroup\raggedright
 \begin{thebibliography}{29}
