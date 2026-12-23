@@ -2,7 +2,7 @@ cff-version: 1.2.0
 message: "If you use this manuscript, please cite it as below."
 type: article
 title: "Reversible Finsler Metrics Guarantee Infinitely Many Closed Geodesics on Projective Spaces and Exotic Spheres"
-version: "v3"
+version: "v4"
 date-released: "2026-12-20"
 doi: "10.5281/zenodo.25177380"
 url: "https://github.com/david44hello/paper_reversible-finsler-geodesics"
